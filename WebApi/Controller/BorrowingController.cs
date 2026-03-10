@@ -22,10 +22,10 @@ public class BorrowingController : ControllerBase
 
     // GET: api/borrowing
     [HttpGet]
-    public async Task<> GetAllBorrowings()
+    public async Task<IActionResult> GetAllBorrowings()
     {
         var borrowings = await borrowingService.GetAllBorrowingsAsync();
-        return borrowings;
+        return Ok(borrowings);
     }
 
     // GET: api/borrowing/history/5
